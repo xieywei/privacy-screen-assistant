@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- Clean monochrome shield for GNOME dark top bar (standby) -->
+  <path d="M12 2.5 L19.5 5.3 V11.5 C19.5 16.2 16.4 19.7 12 21.5 C7.6 19.7 4.5 16.2 4.5 11.5 V5.3 Z"
+        fill="none" stroke="#e5e7eb" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M8 12 C9.2 9.8 10.6 9 12 9 C13.4 9 14.8 9.8 16 12 C14.8 14.2 13.4 15 12 15 C10.6 15 9.2 14.2 8 12 Z"
+        fill="none" stroke="#e5e7eb" stroke-width="1.6"/>
+  <circle cx="12" cy="12" r="1.4" fill="#e5e7eb"/>
+</svg>

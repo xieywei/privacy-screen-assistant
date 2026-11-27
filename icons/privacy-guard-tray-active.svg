@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <!-- High-visibility red shield with slash for active privacy mode -->
+  <path d="M12 2.2 L19.8 5.2 V11.5 C19.8 16.5 16.5 20.1 12 22 C7.5 20.1 4.2 16.5 4.2 11.5 V5.2 Z"
+        fill="#ef4444" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
+  <path d="M7.8 12 C9 9.7 10.5 8.9 12 8.9 C13.5 8.9 15 9.7 16.2 12 C15 14.3 13.5 15.1 12 15.1 C10.5 15.1 9 14.3 7.8 12 Z"
+        fill="none" stroke="#ffffff" stroke-width="1.6"/>
+  <circle cx="12" cy="12" r="1.4" fill="#ffffff"/>
+  <line x1="7.5" y1="16.5" x2="16.5" y2="7.5" stroke="#fef08a" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
